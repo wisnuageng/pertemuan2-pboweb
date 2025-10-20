@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Formulir Pendaftaran</title>
+<style>
+body {font-family: Arial; background: #e3f2fd; padding: 30px;}
+form {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+input, select, button {
+  width: 100%; padding: 10px; margin: 8px 0;
+  border: 1px solid #ccc; border-radius: 5px;
+}
+button {background: #2196f3; color: white; border: none;}
+button:hover {background: #0b7dda;}
+</style>
+</head>
+<body>
+<form>
+  <h2>Pendaftaran Pengguna</h2>
+  <label>Nama Lengkap</label>
+  <input type="text" required>
+  <label>Email</label>
+  <input type="email" required>
+  <label>Jenis Kelamin</label>
+  <select>
+    <option>Laki-laki</option>
+    <option>Perempuan</option>
+  </select>
+  <label>Password</label>
+  <input type="password" required>
+  <button type="submit">Daftar</button>
+</form>
+</body>
+</html>

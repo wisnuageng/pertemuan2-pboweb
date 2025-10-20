@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Galeri Foto</title>
+<style>
+body {font-family: sans-serif; background: #fafafa;}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px; padding: 20px;
+}
+.gallery img {
+  width: 100%; border-radius: 10px;
+  transition: transform .3s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+<h1 style="text-align:center;">Galeri Foto</h1>
+<div class="gallery">
+  <img src="https://picsum.photos/300/200?1">
+  <img src="https://picsum.photos/300/200?2">
+  <img src="https://picsum.photos/300/200?3">
+  <img src="https://picsum.photos/300/200?4">
+</div>
+</body>
+</html>
